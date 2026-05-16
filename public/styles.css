@@ -321,6 +321,7 @@ main {
 .product-body {
   display: grid;
   gap: 16px;
+  min-width: 0;
   padding: 18px;
 }
 
@@ -416,14 +417,16 @@ main {
 .rent-controls,
 .detail-rent-panel {
   display: grid;
-  grid-template-columns: 1fr 96px;
+  grid-template-columns: minmax(0, 1fr) 96px;
   gap: 10px;
+  min-width: 0;
 }
 
 /* ─── Form elements ──────────────────────────────────────────────────────── */
 label {
   display: grid;
   gap: 6px;
+  min-width: 0;
   color: var(--muted);
   font-size: 11.5px;
   font-weight: 600;
@@ -435,6 +438,8 @@ input,
 select,
 textarea {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   min-height: 44px;
   padding: 10px 14px;
   border: 1.5px solid var(--line);
@@ -446,6 +451,16 @@ textarea {
     border-color var(--duration) var(--ease-out),
     box-shadow var(--duration) var(--ease-out);
   outline: none;
+}
+
+input[type="date"] {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+input[type="date"]::-webkit-date-and-time-value {
+  min-height: 1.2em;
+  text-align: left;
 }
 
 input:focus,
@@ -1323,6 +1338,13 @@ hr {
 
 /* ─── Responsive — 430px ─────────────────────────────────────────────────── */
 @media (max-width: 430px) {
+  input,
+  select,
+  textarea {
+    padding-inline: 10px;
+    font-size: 13px;
+  }
+
   .brand-mark {
     width: 36px;
     height: 36px;
