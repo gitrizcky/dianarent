@@ -1,0 +1,14 @@
+{
+  "name": "dianarent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/server.ts",
+    "start": "bun run src/server.ts",
+    "check": "bun build src/server.ts --target=bun --outdir=/tmp/dianarent-check && bun build public/app.js --target=browser --outdir=/tmp/dianarent-check"
+  },
+  "engines": {
+    "bun": ">=1.3.0"
+  }
+}
