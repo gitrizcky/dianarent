@@ -41,3 +41,4 @@ After editing `src/server.ts`, restart the server. For files in `public/`, a bro
 - Admin login is a client-side check with credentials in `app.js`; it protects nothing.
 - The admin Policy tab is a static mockup: "Save Draft" has no handler.
 - There is no `.gitignore`; stage files by name.
+- GitHub (`origin`) is the primary remote. The `gitlab` remote is left over from an ongoing migration to GitHub.
