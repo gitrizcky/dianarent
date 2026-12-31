@@ -37,7 +37,7 @@ After editing `src/server.ts`, restart the server. For files in `public/`, a bro
 ## Traps
 
 - Edits to `defaultProducts` or `defaultBookings` do not appear in a browser that has saved data. Clear the localStorage keys `dianarent.products` and `dianarent.bookings`.
-- Submitting checkout saves a booking and opens a `wa.me` draft to the number in `whatsappNumber`. Do not send that draft when testing.
+- Submitting checkout saves a booking and opens a `wa.me` draft to `whatsappNumber`, a live business number. Do not send that draft when testing.
 - Admin login is a client-side check with credentials in `app.js`; it protects nothing.
 - The admin Policy tab is a static mockup: "Save Draft" has no handler.
 - There is no `.gitignore`; stage files by name.
